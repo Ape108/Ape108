@@ -1,7 +1,7 @@
 ### Cameron Akhtar
 **Quantitative Researcher | High-Performance Computing | Applied Machine Learning**
 
-I am a Junior Honors Computer Science student at UMKC (Minors in Mathematics, Statistics, and Data Analytics) and a Quantitative Trading Intern in Power Markets at Evergy. My work focuses on the intersection of stochastic modeling, low-latency system design, and artificial intelligence to build robust pricing engines and data-driven trading strategies.
+I am a Junior Honors Computer Science student at UMKC (Minors in Mathematics, Statistics, and Data Analytics) and a previous Quantitative Trading Intern in Power Markets at Evergy. My work focuses on the intersection of stochastic modeling, low-latency system design, and artificial intelligence to build robust pricing engines and data-driven trading strategies.
 
 ---
 
